@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1022995887186",
+    "project_id": "clinicbooking-96383",
+    "storage_bucket": "clinicbooking-96383.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1022995887186:android:cbb2c105d2e27fcd431b8b",
+        "android_client_info": {
+          "package_name": "com.example.clinicbooking"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCFIuQMvtdvzq6CpNeAqWNKD-aQBMeRKxU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

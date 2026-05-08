@@ -1,0 +1,8 @@
+node_modules
+.next
+.env
+
+.gradle
+.idea
+build
+local.properties

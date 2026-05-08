@@ -1,0 +1,451 @@
+.admin-root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: #f6f7fb;
+  color: #111;
+}
+
+.admin-body {
+  display: flex;
+  min-height: calc(100vh - 56px);
+}
+
+/* ===== Sidebar ===== */
+.sidebar {
+  width: 210px; /* trước 240 */
+  background: #ffffff;
+  border-right: 1px solid #e6e6e6;
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 12px;
+}
+
+.sidebar-brand {
+  padding: 16px;
+  border-bottom: 1px solid #e6e6e6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sidebar-logo {
+  width: 54px;
+  height: 54px;
+  object-fit: contain;
+}
+
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+  gap: 6px;
+}
+
+.nav-item {
+  padding: 10px 12px;
+  border-radius: 10px;
+  text-decoration: none;
+  color: #333;
+  font-weight: 800; /* thêm */
+}
+
+.nav-item.active {
+  background: #e8f0ff;
+  color: #1b4fd6;
+  font-weight: 700;
+}
+
+/* đẩy profile-card xuống đáy */
+.sidebar-spacer { flex: 1; }
+
+.profile-card {
+  margin: 12px;
+  border: 1px solid #e6e6e6;
+  border-radius: 14px;
+  padding: 12px;
+  background: #fff;
+}
+
+.profile-avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 18px;
+  background: #eaf1ff;
+  display: grid;
+  place-items: center;
+  font-weight: 900;
+  font-size: 26px;
+  color: #1b4fd6;
+  border: 1px solid #dbe6ff;
+}
+
+.profile-name {
+  margin-top: 10px;
+  font-weight: 900;
+  font-size: 20px;
+}
+
+.profile-email {
+  margin-top: 2px;
+  color: #666;
+  font-size: 13px;
+  word-break: break-all;
+}
+
+/* ===== Main ===== */
+.admin-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.topbar {
+  height: 56px;
+  width: 100%;
+  display: grid;
+  grid-template-columns: 210px 1fr 210px; /* khớp sidebar 210px */
+  align-items: center;
+  padding: 0 12px;
+  background: #2f6fb7;
+  color: #fff;
+}
+
+.topbar-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-left: 6px;
+}
+
+.topbar-center {
+  text-align: center;
+  font-weight: 900;
+  letter-spacing: 0.4px;
+}
+
+.topbar-right {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  align-items: center;
+}
+
+.topbar-logo {
+  width: 34px;
+  height: 34px;
+  object-fit: contain;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 10px;
+  padding: 4px;
+}
+
+.btn-ghost {
+  background: rgba(255,255,255,0.15);
+  color: #fff;
+  border: 0;
+  padding: 6px 10px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.admin-content {
+  flex: 1;
+  padding: 18px;
+  min-width: 0;
+}
+
+/* container giúp 2 bên đều nhau */
+.container {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* ===== Common UI ===== */
+.page-title {
+  margin: 8px 0 12px 0;
+  font-size: 20px;
+  font-weight: 900;
+  text-align: center;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #e8e8e8;
+  border-radius: 14px;
+  padding: 14px;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.table th {
+  background: #3aa96b;
+  color: #fff;
+  text-align: left;
+  padding: 10px;
+}
+
+.table td {
+  padding: 10px;
+  border-top: 1px solid #eee;
+}
+
+label { display: block; font-size: 13px; margin-bottom: 6px; color: #333; }
+
+input, select, textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  outline: none;
+  background: #fff;
+}
+
+/* grids */
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 12px;
+}
+
+.form-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.form-grid-3 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 12px;
+}
+
+@media (max-width: 900px) {
+  .form-grid,
+  .form-grid-2,
+  .form-grid-3 { grid-template-columns: 1fr; }
+}
+
+.col-span-2 { grid-column: span 2; }
+
+.slot-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.slot {
+  border: 1px solid #cfcfcf;
+  background: #fff;
+  padding: 8px 12px;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background: #2f6fb7;
+  color: #fff;
+  border: 0;
+  padding: 10px 14px;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.btn-outline {
+  width: 100%;
+  margin-top: 0;
+  border: 1px solid #c8d7ff;
+  background: #fff;
+  color: #1b4fd6;
+  padding: 10px 12px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.btn-danger {
+  width: 100%;
+  margin-top: 10px;
+  border: 0;
+  background: #d85a4a;
+  color: #fff;
+  padding: 10px 12px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 800;
+}
+
+/* ===== Auth pages ===== */
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 520px;
+  background: #fff;
+  border: 1px solid #e6e6e6;
+  border-radius: 16px;
+  padding: 18px;
+  overflow: hidden;
+}
+
+.auth-title {
+  margin: 0 0 14px 0;
+  font-size: 26px;
+  font-weight: 900;
+}
+
+.auth-form {
+  display: grid;
+  gap: 10px;
+  max-width: 100%;
+}
+
+.error { color: #d11; margin: 0; font-size: 13px; }
+.muted { color: #666; font-size: 13px; }
+.link { color: #1b4fd6; cursor: pointer; }
+
+/* ===== Profile (Cách B) ===== */
+.profile-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 0.6fr;
+  gap: 18px;
+  align-items: start;
+}
+
+@media (max-width: 900px) {
+  .profile-grid { grid-template-columns: 1fr; }
+}
+
+.profile-preview {
+  border: 1px solid #e6e6e6;
+  border-radius: 16px;
+  padding: 14px;
+  background: #fff;
+}
+
+.avatar-preview {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid #e6e6e6;
+  background: #f6f7fb;
+  display: grid;
+  place-items: center;
+}
+
+.avatar-preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.avatar-fallback {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  place-items: center;
+  font-size: 54px;
+  font-weight: 900;
+  color: #1b4fd6;
+}
+
+.preview-name {
+  margin-top: 12px;
+  font-weight: 900;
+  font-size: 18px;
+  text-align: center;
+}
+
+.auth-form input { box-sizing: border-box; }
+.auth-card { max-width: 520px; width: 100%; }
+
+/* ===== Password eye toggle ===== */
+.pw-wrap {
+  position: relative;
+  width: 100%;
+}
+
+.pw-input {
+  padding-right: 44px !important; /* chừa chỗ cho icon */
+}
+
+.pw-toggle {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+
+  background: transparent;
+  border: 0;
+  padding: 4px;
+
+  cursor: pointer;
+  color: #111;         /* icon màu đen */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pw-toggle svg {
+  font-size: 22px;
+}
+
+/* cột nút */
+.form-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+/* nút trong grid không bị full + không bị margin-top */
+.btn-inline {
+  width: auto;
+  margin-top: 0;
+  max-width: 180px;
+}
+/* ===== Doctor MySchedule header: canh đẹp ===== */
+.week-grid{
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 12px;
+  align-items: start;
+}
+
+.week-actions{
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-start;
+  padding-top: 26px; /* ✅ canh xuống ngang input (label ~13px + margin 6px) */
+}
+
+.week-actions .btn-outline{
+  width: auto !important;      /* ✅ ăn chắc thắng */
+  max-width: 180px;
+  margin-top: 0 !important;
+}
+
+/* Mobile */
+@media (max-width: 900px){
+  .week-grid{ grid-template-columns: 1fr; }
+  .week-actions{ padding-top: 0; justify-content: flex-start; }
+  .week-actions .btn-outline{
+    width: 100% !important;
+    max-width: none;
+  }
+}
